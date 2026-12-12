@@ -1,0 +1,111 @@
+--------------------------------------------------------------------------------
+Release 10.1 Trace  (nt)
+Copyright (c) 1995-2008 Xilinx, Inc.  All rights reserved.
+
+C:\Progra~1\Xilinx\10.1\ISE\bin\nt\unwrapped\trce.exe -ise
+C:/Documents and Settings/micro/Desktop/Chih-En/HW8/cordic_set8.ise -intstyle
+ise -v 3 -s 4 -xml Cordic Cordic.ncd -o Cordic.twr Cordic.pcf
+
+Design file:              Cordic.ncd
+Physical constraint file: Cordic.pcf
+Device,package,speed:     xc3s1200e,fg320,-4 (PRODUCTION 1.27 2008-01-09)
+Report level:             verbose report
+
+Environment Variable      Effect 
+--------------------      ------ 
+NONE                      No environment variables were set
+--------------------------------------------------------------------------------
+
+INFO:Timing:2698 - No timing constraints found, doing default enumeration.
+INFO:Timing:2752 - To get complete path coverage, use the unconstrained paths 
+   option. All paths that are not constrained will be reported in the 
+   unconstrained paths section(s) of the report.
+INFO:Timing:3339 - The clock-to-out numbers in this timing report are based on 
+   a 50 Ohm transmission line loading model.  For the details of this model, 
+   and for more information on accounting for different loading conditions, 
+   please see the device datasheet.
+
+
+
+Data Sheet report:
+-----------------
+All values displayed in nanoseconds (ns)
+
+Setup/Hold to clock CLK
+------------+------------+------------+------------------+--------+
+            |  Setup to  |  Hold to   |                  | Clock  |
+Source      | clk (edge) | clk (edge) |Internal Clock(s) | Phase  |
+------------+------------+------------+------------------+--------+
+f<0>        |  513.117(R)|   -3.526(R)|CLK_BUFGP         |   0.000|
+f<1>        |  503.331(R)|   -3.969(R)|CLK_BUFGP         |   0.000|
+f<2>        |    5.098(R)|   -1.127(R)|CLK_BUFGP         |   0.000|
+f<3>        |  498.269(R)|   -1.242(R)|CLK_BUFGP         |   0.000|
+x<0>        |  498.918(R)|  -25.219(R)|CLK_BUFGP         |   0.000|
+x<1>        |  498.688(R)|  -24.898(R)|CLK_BUFGP         |   0.000|
+x<2>        |  496.627(R)|  -24.866(R)|CLK_BUFGP         |   0.000|
+x<3>        |  496.383(R)|  -23.985(R)|CLK_BUFGP         |   0.000|
+x<4>        |  495.479(R)|  -24.259(R)|CLK_BUFGP         |   0.000|
+x<5>        |  493.752(R)|  -23.532(R)|CLK_BUFGP         |   0.000|
+x<6>        |  492.566(R)|  -23.095(R)|CLK_BUFGP         |   0.000|
+x<7>        |  492.130(R)|  -22.960(R)|CLK_BUFGP         |   0.000|
+x<8>        |  491.872(R)|  -22.170(R)|CLK_BUFGP         |   0.000|
+x<9>        |  491.374(R)|  -22.140(R)|CLK_BUFGP         |   0.000|
+x<10>       |  487.230(R)|  -21.211(R)|CLK_BUFGP         |   0.000|
+x<11>       |  487.504(R)|  -21.297(R)|CLK_BUFGP         |   0.000|
+x<12>       |  485.773(R)|  -20.288(R)|CLK_BUFGP         |   0.000|
+x<13>       |  485.251(R)|  -19.979(R)|CLK_BUFGP         |   0.000|
+x<14>       |  483.349(R)|  -19.921(R)|CLK_BUFGP         |   0.000|
+x<15>       |  500.564(R)|  -17.087(R)|CLK_BUFGP         |   0.000|
+y<0>        |  506.524(R)|  -22.206(R)|CLK_BUFGP         |   0.000|
+y<1>        |  506.227(R)|  -21.968(R)|CLK_BUFGP         |   0.000|
+y<2>        |  506.182(R)|  -21.932(R)|CLK_BUFGP         |   0.000|
+y<3>        |  505.762(R)|  -21.596(R)|CLK_BUFGP         |   0.000|
+y<4>        |  505.381(R)|  -21.291(R)|CLK_BUFGP         |   0.000|
+y<5>        |  504.177(R)|  -20.328(R)|CLK_BUFGP         |   0.000|
+y<6>        |  504.006(R)|  -20.191(R)|CLK_BUFGP         |   0.000|
+y<7>        |  504.461(R)|  -20.555(R)|CLK_BUFGP         |   0.000|
+y<8>        |  502.944(R)|  -19.342(R)|CLK_BUFGP         |   0.000|
+y<9>        |  503.431(R)|  -19.732(R)|CLK_BUFGP         |   0.000|
+y<10>       |  501.059(R)|  -17.834(R)|CLK_BUFGP         |   0.000|
+y<11>       |  501.605(R)|  -18.271(R)|CLK_BUFGP         |   0.000|
+y<12>       |  499.966(R)|  -16.960(R)|CLK_BUFGP         |   0.000|
+y<13>       |  499.504(R)|  -16.590(R)|CLK_BUFGP         |   0.000|
+y<14>       |  500.161(R)|  -17.115(R)|CLK_BUFGP         |   0.000|
+y<15>       |  498.814(R)|  -16.038(R)|CLK_BUFGP         |   0.000|
+------------+------------+------------+------------------+--------+
+
+Clock CLK to Pad
+------------+------------+------------------+--------+
+            | clk (edge) |                  | Clock  |
+Destination |   to PAD   |Internal Clock(s) | Phase  |
+------------+------------+------------------+--------+
+r<0>        |    6.269(R)|CLK_BUFGP         |   0.000|
+r<1>        |    6.265(R)|CLK_BUFGP         |   0.000|
+r<2>        |    6.244(R)|CLK_BUFGP         |   0.000|
+r<3>        |    6.253(R)|CLK_BUFGP         |   0.000|
+r<4>        |    6.253(R)|CLK_BUFGP         |   0.000|
+r<5>        |    6.247(R)|CLK_BUFGP         |   0.000|
+r<6>        |    6.238(R)|CLK_BUFGP         |   0.000|
+r<7>        |    6.238(R)|CLK_BUFGP         |   0.000|
+r<8>        |    6.247(R)|CLK_BUFGP         |   0.000|
+r<9>        |    6.266(R)|CLK_BUFGP         |   0.000|
+r<10>       |    6.256(R)|CLK_BUFGP         |   0.000|
+r<11>       |    6.266(R)|CLK_BUFGP         |   0.000|
+r<12>       |    6.323(R)|CLK_BUFGP         |   0.000|
+r<13>       |    6.292(R)|CLK_BUFGP         |   0.000|
+r<14>       |    6.292(R)|CLK_BUFGP         |   0.000|
+r<15>       |    6.349(R)|CLK_BUFGP         |   0.000|
+------------+------------+------------------+--------+
+
+
+Analysis completed Sat Dec 12 10:14:45 2026 
+--------------------------------------------------------------------------------
+
+Trace Settings:
+-------------------------
+Trace Settings 
+
+Peak Memory Usage: 132 MB
+
+
+
