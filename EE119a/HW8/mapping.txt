@@ -1,0 +1,292 @@
+Release 10.1 Map K.39 (nt)
+Xilinx Mapping Report File for Design 'Cordic'
+
+Design Information
+------------------
+Command Line   : map -ise "C:/Documents and
+Settings/micro/Desktop/Chih-En/HW8/cordic_set8.ise" -intstyle ise -p
+xc3s1200e-fg320-4 -cm area -pr off -k 4 -c 100 -o Cordic_map.ncd Cordic.ngd
+Cordic.pcf 
+Target Device  : xc3s1200e
+Target Package : fg320
+Target Speed   : -4
+Mapper Version : spartan3e -- $Revision: 1.46.12.2 $
+Mapped Date    : Fri Dec 11 17:34:42 2026
+
+Design Summary
+--------------
+Number of errors:      0
+Number of warnings:    1
+Logic Utilization:
+  Number of 4 input LUTs:             3,688 out of  17,344   21%
+Logic Distribution:
+  Number of occupied Slices:          2,038 out of   8,672   23%
+    Number of Slices containing only related logic:   2,038 out of   2,038 100%
+    Number of Slices containing unrelated logic:          0 out of   2,038   0%
+      *See NOTES below for an explanation of the effects of unrelated logic.
+  Total Number of 4 input LUTs:       3,688 out of  17,344   21%
+  Number of bonded IOBs:                 53 out of     250   21%
+    IOB Flip Flops:                      16
+  Number of BUFGMUXs:                     1 out of      24    4%
+
+Peak Memory Usage:  170 MB
+Total REAL time to MAP completion:  2 secs 
+Total CPU time to MAP completion:   2 secs 
+
+NOTES:
+
+   Related logic is defined as being logic that shares connectivity - e.g. two
+   LUTs are "related" if they share common inputs.  When assembling slices,
+   Map gives priority to combine logic that is related.  Doing so results in
+   the best timing performance.
+
+   Unrelated logic shares no connectivity.  Map will only begin packing
+   unrelated logic into a slice once 99% of the slices are occupied through
+   related logic packing.
+
+   Note that once logic distribution reaches the 99% level through related
+   logic packing, this does not mean the device is completely utilized.
+   Unrelated logic packing will then begin, continuing until all usable LUTs
+   and FFs are occupied.  Depending on your timing budget, increased levels of
+   unrelated logic packing may adversely affect the overall timing performance
+   of your design.
+
+Table of Contents
+-----------------
+Section 1 - Errors
+Section 2 - Warnings
+Section 3 - Informational
+Section 4 - Removed Logic Summary
+Section 5 - Removed Logic
+Section 6 - IOB Properties
+Section 7 - RPMs
+Section 8 - Guide Report
+Section 9 - Area Group and Partition Summary
+Section 10 - Modular Design Summary
+Section 11 - Timing Report
+Section 12 - Configuration String Information
+Section 13 - Control Set Information
+Section 14 - Utilization by Hierarchy
+
+Section 1 - Errors
+------------------
+
+Section 2 - Warnings
+--------------------
+WARNING:LIT:243 - Logical network f<4> has no load.
+
+Section 3 - Informational
+-------------------------
+INFO:MapLib:562 - No environment variables are currently set.
+INFO:LIT:244 - All of the single ended outputs in this design are using slew
+   rate limited output drivers. The delay on speed critical single ended outputs
+   can be dramatically reduced by designating them as fast outputs.
+
+Section 4 - Removed Logic Summary
+---------------------------------
+
+Section 5 - Removed Logic
+-------------------------
+
+Section 6 - IOB Properties
+--------------------------
+
++-------------------------------------------------------------------------------------------------------------------------------------------------+
+| IOB Name                           | Type             | Direction | IO Standard          | Drive    | Slew | Reg (s)      | Resistor | IOB      |
+|                                    |                  |           |                      | Strength | Rate |              |          | Delay    |
++-------------------------------------------------------------------------------------------------------------------------------------------------+
+| CLK                                | IBUF             | INPUT     | LVCMOS25             |          |      |              |          | 0 / 0    |
+| f<0>                               | IBUF             | INPUT     | LVCMOS25             |          |      |              |          | 0 / 0    |
+| f<1>                               | IBUF             | INPUT     | LVCMOS25             |          |      |              |          | 0 / 0    |
+| f<2>                               | IBUF             | INPUT     | LVCMOS25             |          |      |              |          | 0 / 0    |
+| f<3>                               | IBUF             | INPUT     | LVCMOS25             |          |      |              |          | 0 / 0    |
+| r<0>                               | IOB              | OUTPUT    | LVCMOS25             | 12       | SLOW | OFF1         |          | 0 / 0    |
+| r<1>                               | IOB              | OUTPUT    | LVCMOS25             | 12       | SLOW | OFF1         |          | 0 / 0    |
+| r<2>                               | IOB              | OUTPUT    | LVCMOS25             | 12       | SLOW | OFF1         |          | 0 / 0    |
+| r<3>                               | IOB              | OUTPUT    | LVCMOS25             | 12       | SLOW | OFF1         |          | 0 / 0    |
+| r<4>                               | IOB              | OUTPUT    | LVCMOS25             | 12       | SLOW | OFF1         |          | 0 / 0    |
+| r<5>                               | IOB              | OUTPUT    | LVCMOS25             | 12       | SLOW | OFF1         |          | 0 / 0    |
+| r<6>                               | IOB              | OUTPUT    | LVCMOS25             | 12       | SLOW | OFF1         |          | 0 / 0    |
+| r<7>                               | IOB              | OUTPUT    | LVCMOS25             | 12       | SLOW | OFF1         |          | 0 / 0    |
+| r<8>                               | IOB              | OUTPUT    | LVCMOS25             | 12       | SLOW | OFF1         |          | 0 / 0    |
+| r<9>                               | IOB              | OUTPUT    | LVCMOS25             | 12       | SLOW | OFF1         |          | 0 / 0    |
+| r<10>                              | IOB              | OUTPUT    | LVCMOS25             | 12       | SLOW | OFF1         |          | 0 / 0    |
+| r<11>                              | IOB              | OUTPUT    | LVCMOS25             | 12       | SLOW | OFF1         |          | 0 / 0    |
+| r<12>                              | IOB              | OUTPUT    | LVCMOS25             | 12       | SLOW | OFF1         |          | 0 / 0    |
+| r<13>                              | IOB              | OUTPUT    | LVCMOS25             | 12       | SLOW | OFF1         |          | 0 / 0    |
+| r<14>                              | IOB              | OUTPUT    | LVCMOS25             | 12       | SLOW | OFF1         |          | 0 / 0    |
+| r<15>                              | IOB              | OUTPUT    | LVCMOS25             | 12       | SLOW | OFF1         |          | 0 / 0    |
+| x<0>                               | IBUF             | INPUT     | LVCMOS25             |          |      |              |          | 0 / 0    |
+| x<1>                               | IBUF             | INPUT     | LVCMOS25             |          |      |              |          | 0 / 0    |
+| x<2>                               | IBUF             | INPUT     | LVCMOS25             |          |      |              |          | 0 / 0    |
+| x<3>                               | IBUF             | INPUT     | LVCMOS25             |          |      |              |          | 0 / 0    |
+| x<4>                               | IBUF             | INPUT     | LVCMOS25             |          |      |              |          | 0 / 0    |
+| x<5>                               | IBUF             | INPUT     | LVCMOS25             |          |      |              |          | 0 / 0    |
+| x<6>                               | IBUF             | INPUT     | LVCMOS25             |          |      |              |          | 0 / 0    |
+| x<7>                               | IBUF             | INPUT     | LVCMOS25             |          |      |              |          | 0 / 0    |
+| x<8>                               | IBUF             | INPUT     | LVCMOS25             |          |      |              |          | 0 / 0    |
+| x<9>                               | IBUF             | INPUT     | LVCMOS25             |          |      |              |          | 0 / 0    |
+| x<10>                              | IBUF             | INPUT     | LVCMOS25             |          |      |              |          | 0 / 0    |
+| x<11>                              | IBUF             | INPUT     | LVCMOS25             |          |      |              |          | 0 / 0    |
+| x<12>                              | IBUF             | INPUT     | LVCMOS25             |          |      |              |          | 0 / 0    |
+| x<13>                              | IBUF             | INPUT     | LVCMOS25             |          |      |              |          | 0 / 0    |
+| x<14>                              | IBUF             | INPUT     | LVCMOS25             |          |      |              |          | 0 / 0    |
+| x<15>                              | IBUF             | INPUT     | LVCMOS25             |          |      |              |          | 0 / 0    |
+| y<0>                               | IBUF             | INPUT     | LVCMOS25             |          |      |              |          | 0 / 0    |
+| y<1>                               | IBUF             | INPUT     | LVCMOS25             |          |      |              |          | 0 / 0    |
+| y<2>                               | IBUF             | INPUT     | LVCMOS25             |          |      |              |          | 0 / 0    |
+| y<3>                               | IBUF             | INPUT     | LVCMOS25             |          |      |              |          | 0 / 0    |
+| y<4>                               | IBUF             | INPUT     | LVCMOS25             |          |      |              |          | 0 / 0    |
+| y<5>                               | IBUF             | INPUT     | LVCMOS25             |          |      |              |          | 0 / 0    |
+| y<6>                               | IBUF             | INPUT     | LVCMOS25             |          |      |              |          | 0 / 0    |
+| y<7>                               | IBUF             | INPUT     | LVCMOS25             |          |      |              |          | 0 / 0    |
+| y<8>                               | IBUF             | INPUT     | LVCMOS25             |          |      |              |          | 0 / 0    |
+| y<9>                               | IBUF             | INPUT     | LVCMOS25             |          |      |              |          | 0 / 0    |
+| y<10>                              | IBUF             | INPUT     | LVCMOS25             |          |      |              |          | 0 / 0    |
+| y<11>                              | IBUF             | INPUT     | LVCMOS25             |          |      |              |          | 0 / 0    |
+| y<12>                              | IBUF             | INPUT     | LVCMOS25             |          |      |              |          | 0 / 0    |
+| y<13>                              | IBUF             | INPUT     | LVCMOS25             |          |      |              |          | 0 / 0    |
+| y<14>                              | IBUF             | INPUT     | LVCMOS25             |          |      |              |          | 0 / 0    |
+| y<15>                              | IBUF             | INPUT     | LVCMOS25             |          |      |              |          | 0 / 0    |
++-------------------------------------------------------------------------------------------------------------------------------------------------+
+
+Section 7 - RPMs
+----------------
+
+Section 8 - Guide Report
+------------------------
+Guide not run on this design.
+
+Section 9 - Area Group and Partition Summary
+--------------------------------------------
+
+Partition Implementation Status
+-------------------------------
+
+  No Partitions were found in this design.
+
+-------------------------------
+
+Area Group Information
+----------------------
+
+  No area groups were found in this design.
+
+----------------------
+
+Section 10 - Modular Design Summary
+-----------------------------------
+Modular Design not used for this design.
+
+Section 11 - Timing Report
+--------------------------
+This design was not run using timing mode.
+
+Section 12 - Configuration String Details
+-----------------------------------------
+Use the "-detail" map option to print out Configuration Strings
+
+Section 13 - Control Set Information
+------------------------------------
+No control set information for this architecture.
+
+Section 14 - Utilization by Hierarchy
+-------------------------------------
++---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+| Module                      | Partition | Slices        | Slice Reg     | LUTs          | LUTRAM        | BRAM      | MULT18X18 | BUFG  | DCM   | Full Hierarchical Name                    |
++---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+| Cordic/                     |           | 84/2396       | 0/0           | 143/3688      | 0/0           | 0/0       | 0/0       | 1/1   | 0/0   | Cordic                                    |
+| +CORDIC_0_16[0].CORDIC_INST |           | 3/93          | 0/0           | 4/148         | 0/0           | 0/0       | 0/0       | 0/0   | 0/0   | Cordic/CORDIC_0_16[0].CORDIC_INST         |
+| ++x_calc                    |           | 28/28         | 0/0           | 52/52         | 0/0           | 0/0       | 0/0       | 0/0   | 0/0   | Cordic/CORDIC_0_16[0].CORDIC_INST/x_calc  |
+| ++y_calc                    |           | 42/42         | 0/0           | 57/57         | 0/0           | 0/0       | 0/0       | 0/0   | 0/0   | Cordic/CORDIC_0_16[0].CORDIC_INST/y_calc  |
+| ++z_calc                    |           | 20/20         | 0/0           | 35/35         | 0/0           | 0/0       | 0/0       | 0/0   | 0/0   | Cordic/CORDIC_0_16[0].CORDIC_INST/z_calc  |
+| +CORDIC_0_16[10].CORDIC_INS |           | 7/118         | 0/0           | 7/182         | 0/0           | 0/0       | 0/0       | 0/0   | 0/0   | Cordic/CORDIC_0_16[10].CORDIC_INST        |
+| ++x_calc                    |           | 39/39         | 0/0           | 62/62         | 0/0           | 0/0       | 0/0       | 0/0   | 0/0   | Cordic/CORDIC_0_16[10].CORDIC_INST/x_calc |
+| ++y_calc                    |           | 45/45         | 0/0           | 63/63         | 0/0           | 0/0       | 0/0       | 0/0   | 0/0   | Cordic/CORDIC_0_16[10].CORDIC_INST/y_calc |
+| ++z_calc                    |           | 27/27         | 0/0           | 50/50         | 0/0           | 0/0       | 0/0       | 0/0   | 0/0   | Cordic/CORDIC_0_16[10].CORDIC_INST/z_calc |
+| +CORDIC_0_16[11].CORDIC_INS |           | 4/116         | 0/0           | 4/174         | 0/0           | 0/0       | 0/0       | 0/0   | 0/0   | Cordic/CORDIC_0_16[11].CORDIC_INST        |
+| ++x_calc                    |           | 42/42         | 0/0           | 61/61         | 0/0           | 0/0       | 0/0       | 0/0   | 0/0   | Cordic/CORDIC_0_16[11].CORDIC_INST/x_calc |
+| ++y_calc                    |           | 43/43         | 0/0           | 61/61         | 0/0           | 0/0       | 0/0       | 0/0   | 0/0   | Cordic/CORDIC_0_16[11].CORDIC_INST/y_calc |
+| ++z_calc                    |           | 27/27         | 0/0           | 48/48         | 0/0           | 0/0       | 0/0       | 0/0   | 0/0   | Cordic/CORDIC_0_16[11].CORDIC_INST/z_calc |
+| +CORDIC_0_16[12].CORDIC_INS |           | 3/110         | 0/0           | 4/172         | 0/0           | 0/0       | 0/0       | 0/0   | 0/0   | Cordic/CORDIC_0_16[12].CORDIC_INST        |
+| ++x_calc                    |           | 41/41         | 0/0           | 60/60         | 0/0           | 0/0       | 0/0       | 0/0   | 0/0   | Cordic/CORDIC_0_16[12].CORDIC_INST/x_calc |
+| ++y_calc                    |           | 39/39         | 0/0           | 60/60         | 0/0           | 0/0       | 0/0       | 0/0   | 0/0   | Cordic/CORDIC_0_16[12].CORDIC_INST/y_calc |
+| ++z_calc                    |           | 27/27         | 0/0           | 48/48         | 0/0           | 0/0       | 0/0       | 0/0   | 0/0   | Cordic/CORDIC_0_16[12].CORDIC_INST/z_calc |
+| +CORDIC_0_16[13].CORDIC_INS |           | 3/106         | 0/0           | 4/171         | 0/0           | 0/0       | 0/0       | 0/0   | 0/0   | Cordic/CORDIC_0_16[13].CORDIC_INST        |
+| ++x_calc                    |           | 37/37         | 0/0           | 59/59         | 0/0           | 0/0       | 0/0       | 0/0   | 0/0   | Cordic/CORDIC_0_16[13].CORDIC_INST/x_calc |
+| ++y_calc                    |           | 39/39         | 0/0           | 59/59         | 0/0           | 0/0       | 0/0       | 0/0   | 0/0   | Cordic/CORDIC_0_16[13].CORDIC_INST/y_calc |
+| ++z_calc                    |           | 27/27         | 0/0           | 49/49         | 0/0           | 0/0       | 0/0       | 0/0   | 0/0   | Cordic/CORDIC_0_16[13].CORDIC_INST/z_calc |
+| +CORDIC_0_16[14].CORDIC_INS |           | 3/103         | 0/0           | 4/167         | 0/0           | 0/0       | 0/0       | 0/0   | 0/0   | Cordic/CORDIC_0_16[14].CORDIC_INST        |
+| ++x_calc                    |           | 38/38         | 0/0           | 58/58         | 0/0           | 0/0       | 0/0       | 0/0   | 0/0   | Cordic/CORDIC_0_16[14].CORDIC_INST/x_calc |
+| ++y_calc                    |           | 37/37         | 0/0           | 58/58         | 0/0           | 0/0       | 0/0       | 0/0   | 0/0   | Cordic/CORDIC_0_16[14].CORDIC_INST/y_calc |
+| ++z_calc                    |           | 25/25         | 0/0           | 47/47         | 0/0           | 0/0       | 0/0       | 0/0   | 0/0   | Cordic/CORDIC_0_16[14].CORDIC_INST/z_calc |
+| +CORDIC_0_16[15].CORDIC_INS |           | 2/94          | 0/0           | 2/151         | 0/0           | 0/0       | 0/0       | 0/0   | 0/0   | Cordic/CORDIC_0_16[15].CORDIC_INST        |
+| ++x_calc                    |           | 37/37         | 0/0           | 58/58         | 0/0           | 0/0       | 0/0       | 0/0   | 0/0   | Cordic/CORDIC_0_16[15].CORDIC_INST/x_calc |
+| ++y_calc                    |           | 34/34         | 0/0           | 58/58         | 0/0           | 0/0       | 0/0       | 0/0   | 0/0   | Cordic/CORDIC_0_16[15].CORDIC_INST/y_calc |
+| ++z_calc                    |           | 21/21         | 0/0           | 33/33         | 0/0           | 0/0       | 0/0       | 0/0   | 0/0   | Cordic/CORDIC_0_16[15].CORDIC_INST/z_calc |
+| +CORDIC_0_16[16].CORDIC_INS |           | 3/105         | 0/0           | 4/167         | 0/0           | 0/0       | 0/0       | 0/0   | 0/0   | Cordic/CORDIC_0_16[16].CORDIC_INST        |
+| ++x_calc                    |           | 36/36         | 0/0           | 57/57         | 0/0           | 0/0       | 0/0       | 0/0   | 0/0   | Cordic/CORDIC_0_16[16].CORDIC_INST/x_calc |
+| ++y_calc                    |           | 39/39         | 0/0           | 57/57         | 0/0           | 0/0       | 0/0       | 0/0   | 0/0   | Cordic/CORDIC_0_16[16].CORDIC_INST/y_calc |
+| ++z_calc                    |           | 27/27         | 0/0           | 49/49         | 0/0           | 0/0       | 0/0       | 0/0   | 0/0   | Cordic/CORDIC_0_16[16].CORDIC_INST/z_calc |
+| +CORDIC_0_16[17].CORDIC_INS |           | 3/101         | 0/0           | 4/163         | 0/0           | 0/0       | 0/0       | 0/0   | 0/0   | Cordic/CORDIC_0_16[17].CORDIC_INST        |
+| ++x_calc                    |           | 35/35         | 0/0           | 56/56         | 0/0           | 0/0       | 0/0       | 0/0   | 0/0   | Cordic/CORDIC_0_16[17].CORDIC_INST/x_calc |
+| ++y_calc                    |           | 35/35         | 0/0           | 56/56         | 0/0           | 0/0       | 0/0       | 0/0   | 0/0   | Cordic/CORDIC_0_16[17].CORDIC_INST/y_calc |
+| ++z_calc                    |           | 28/28         | 0/0           | 47/47         | 0/0           | 0/0       | 0/0       | 0/0   | 0/0   | Cordic/CORDIC_0_16[17].CORDIC_INST/z_calc |
+| +CORDIC_0_16[18].CORDIC_INS |           | 4/102         | 0/0           | 4/163         | 0/0           | 0/0       | 0/0       | 0/0   | 0/0   | Cordic/CORDIC_0_16[18].CORDIC_INST        |
+| ++x_calc                    |           | 35/35         | 0/0           | 55/55         | 0/0           | 0/0       | 0/0       | 0/0   | 0/0   | Cordic/CORDIC_0_16[18].CORDIC_INST/x_calc |
+| ++y_calc                    |           | 35/35         | 0/0           | 55/55         | 0/0           | 0/0       | 0/0       | 0/0   | 0/0   | Cordic/CORDIC_0_16[18].CORDIC_INST/y_calc |
+| ++z_calc                    |           | 28/28         | 0/0           | 49/49         | 0/0           | 0/0       | 0/0       | 0/0   | 0/0   | Cordic/CORDIC_0_16[18].CORDIC_INST/z_calc |
+| +CORDIC_0_16[19].CORDIC_INS |           | 4/83          | 0/0           | 4/143         | 0/0           | 0/0       | 0/0       | 0/0   | 0/0   | Cordic/CORDIC_0_16[19].CORDIC_INST        |
+| ++x_calc                    |           | 28/28         | 0/0           | 50/50         | 0/0           | 0/0       | 0/0       | 0/0   | 0/0   | Cordic/CORDIC_0_16[19].CORDIC_INST/x_calc |
+| ++y_calc                    |           | 30/30         | 0/0           | 50/50         | 0/0           | 0/0       | 0/0       | 0/0   | 0/0   | Cordic/CORDIC_0_16[19].CORDIC_INST/y_calc |
+| ++z_calc                    |           | 21/21         | 0/0           | 39/39         | 0/0           | 0/0       | 0/0       | 0/0   | 0/0   | Cordic/CORDIC_0_16[19].CORDIC_INST/z_calc |
+| +CORDIC_0_16[1].CORDIC_INST |           | 4/128         | 0/0           | 4/186         | 0/0           | 0/0       | 0/0       | 0/0   | 0/0   | Cordic/CORDIC_0_16[1].CORDIC_INST         |
+| ++x_calc                    |           | 47/47         | 0/0           | 69/69         | 0/0           | 0/0       | 0/0       | 0/0   | 0/0   | Cordic/CORDIC_0_16[1].CORDIC_INST/x_calc  |
+| ++y_calc                    |           | 48/48         | 0/0           | 65/65         | 0/0           | 0/0       | 0/0       | 0/0   | 0/0   | Cordic/CORDIC_0_16[1].CORDIC_INST/y_calc  |
+| ++z_calc                    |           | 29/29         | 0/0           | 48/48         | 0/0           | 0/0       | 0/0       | 0/0   | 0/0   | Cordic/CORDIC_0_16[1].CORDIC_INST/z_calc  |
+| +CORDIC_0_16[20].CORDIC_INS |           | 3/45          | 0/0           | 4/72          | 0/0           | 0/0       | 0/0       | 0/0   | 0/0   | Cordic/CORDIC_0_16[20].CORDIC_INST        |
+| ++x_calc                    |           | 15/15         | 0/0           | 23/23         | 0/0           | 0/0       | 0/0       | 0/0   | 0/0   | Cordic/CORDIC_0_16[20].CORDIC_INST/x_calc |
+| ++y_calc                    |           | 15/15         | 0/0           | 24/24         | 0/0           | 0/0       | 0/0       | 0/0   | 0/0   | Cordic/CORDIC_0_16[20].CORDIC_INST/y_calc |
+| ++z_calc                    |           | 12/12         | 0/0           | 21/21         | 0/0           | 0/0       | 0/0       | 0/0   | 0/0   | Cordic/CORDIC_0_16[20].CORDIC_INST/z_calc |
+| +CORDIC_0_16[2].CORDIC_INST |           | 3/143         | 0/0           | 5/196         | 0/0           | 0/0       | 0/0       | 0/0   | 0/0   | Cordic/CORDIC_0_16[2].CORDIC_INST         |
+| ++x_calc                    |           | 54/54         | 0/0           | 70/70         | 0/0           | 0/0       | 0/0       | 0/0   | 0/0   | Cordic/CORDIC_0_16[2].CORDIC_INST/x_calc  |
+| ++y_calc                    |           | 57/57         | 0/0           | 70/70         | 0/0           | 0/0       | 0/0       | 0/0   | 0/0   | Cordic/CORDIC_0_16[2].CORDIC_INST/y_calc  |
+| ++z_calc                    |           | 29/29         | 0/0           | 51/51         | 0/0           | 0/0       | 0/0       | 0/0   | 0/0   | Cordic/CORDIC_0_16[2].CORDIC_INST/z_calc  |
+| +CORDIC_0_16[3].CORDIC_INST |           | 4/136         | 0/0           | 4/190         | 0/0           | 0/0       | 0/0       | 0/0   | 0/0   | Cordic/CORDIC_0_16[3].CORDIC_INST         |
+| ++x_calc                    |           | 50/50         | 0/0           | 68/68         | 0/0           | 0/0       | 0/0       | 0/0   | 0/0   | Cordic/CORDIC_0_16[3].CORDIC_INST/x_calc  |
+| ++y_calc                    |           | 52/52         | 0/0           | 68/68         | 0/0           | 0/0       | 0/0       | 0/0   | 0/0   | Cordic/CORDIC_0_16[3].CORDIC_INST/y_calc  |
+| ++z_calc                    |           | 30/30         | 0/0           | 50/50         | 0/0           | 0/0       | 0/0       | 0/0   | 0/0   | Cordic/CORDIC_0_16[3].CORDIC_INST/z_calc  |
+| +CORDIC_0_16[4].CORDIC_INST |           | 5/131         | 0/0           | 6/191         | 0/0           | 0/0       | 0/0       | 0/0   | 0/0   | Cordic/CORDIC_0_16[4].CORDIC_INST         |
+| ++x_calc                    |           | 47/47         | 0/0           | 67/67         | 0/0           | 0/0       | 0/0       | 0/0   | 0/0   | Cordic/CORDIC_0_16[4].CORDIC_INST/x_calc  |
+| ++y_calc                    |           | 50/50         | 0/0           | 68/68         | 0/0           | 0/0       | 0/0       | 0/0   | 0/0   | Cordic/CORDIC_0_16[4].CORDIC_INST/y_calc  |
+| ++z_calc                    |           | 29/29         | 0/0           | 50/50         | 0/0           | 0/0       | 0/0       | 0/0   | 0/0   | Cordic/CORDIC_0_16[4].CORDIC_INST/z_calc  |
+| +CORDIC_0_16[5].CORDIC_INST |           | 2/102         | 0/0           | 2/184         | 0/0           | 0/0       | 0/0       | 0/0   | 0/0   | Cordic/CORDIC_0_16[5].CORDIC_INST         |
+| ++x_calc                    |           | 35/35         | 0/0           | 67/67         | 0/0           | 0/0       | 0/0       | 0/0   | 0/0   | Cordic/CORDIC_0_16[5].CORDIC_INST/x_calc  |
+| ++y_calc                    |           | 37/37         | 0/0           | 67/67         | 0/0           | 0/0       | 0/0       | 0/0   | 0/0   | Cordic/CORDIC_0_16[5].CORDIC_INST/y_calc  |
+| ++z_calc                    |           | 28/28         | 0/0           | 48/48         | 0/0           | 0/0       | 0/0       | 0/0   | 0/0   | Cordic/CORDIC_0_16[5].CORDIC_INST/z_calc  |
+| +CORDIC_0_16[6].CORDIC_INST |           | 3/129         | 0/0           | 3/185         | 0/0           | 0/0       | 0/0       | 0/0   | 0/0   | Cordic/CORDIC_0_16[6].CORDIC_INST         |
+| ++x_calc                    |           | 47/47         | 0/0           | 66/66         | 0/0           | 0/0       | 0/0       | 0/0   | 0/0   | Cordic/CORDIC_0_16[6].CORDIC_INST/x_calc  |
+| ++y_calc                    |           | 50/50         | 0/0           | 68/68         | 0/0           | 0/0       | 0/0       | 0/0   | 0/0   | Cordic/CORDIC_0_16[6].CORDIC_INST/y_calc  |
+| ++z_calc                    |           | 29/29         | 0/0           | 48/48         | 0/0           | 0/0       | 0/0       | 0/0   | 0/0   | Cordic/CORDIC_0_16[6].CORDIC_INST/z_calc  |
+| +CORDIC_0_16[7].CORDIC_INST |           | 4/122         | 0/0           | 4/182         | 0/0           | 0/0       | 0/0       | 0/0   | 0/0   | Cordic/CORDIC_0_16[7].CORDIC_INST         |
+| ++x_calc                    |           | 45/45         | 0/0           | 65/65         | 0/0           | 0/0       | 0/0       | 0/0   | 0/0   | Cordic/CORDIC_0_16[7].CORDIC_INST/x_calc  |
+| ++y_calc                    |           | 47/47         | 0/0           | 66/66         | 0/0           | 0/0       | 0/0       | 0/0   | 0/0   | Cordic/CORDIC_0_16[7].CORDIC_INST/y_calc  |
+| ++z_calc                    |           | 26/26         | 0/0           | 47/47         | 0/0           | 0/0       | 0/0       | 0/0   | 0/0   | Cordic/CORDIC_0_16[7].CORDIC_INST/z_calc  |
+| +CORDIC_0_16[8].CORDIC_INST |           | 4/125         | 0/0           | 4/179         | 0/0           | 0/0       | 0/0       | 0/0   | 0/0   | Cordic/CORDIC_0_16[8].CORDIC_INST         |
+| ++x_calc                    |           | 45/45         | 0/0           | 64/64         | 0/0           | 0/0       | 0/0       | 0/0   | 0/0   | Cordic/CORDIC_0_16[8].CORDIC_INST/x_calc  |
+| ++y_calc                    |           | 49/49         | 0/0           | 65/65         | 0/0           | 0/0       | 0/0       | 0/0   | 0/0   | Cordic/CORDIC_0_16[8].CORDIC_INST/y_calc  |
+| ++z_calc                    |           | 27/27         | 0/0           | 46/46         | 0/0           | 0/0       | 0/0       | 0/0   | 0/0   | Cordic/CORDIC_0_16[8].CORDIC_INST/z_calc  |
+| +CORDIC_0_16[9].CORDIC_INST |           | 4/120         | 0/0           | 4/179         | 0/0           | 0/0       | 0/0       | 0/0   | 0/0   | Cordic/CORDIC_0_16[9].CORDIC_INST         |
+| ++x_calc                    |           | 44/44         | 0/0           | 63/63         | 0/0           | 0/0       | 0/0       | 0/0   | 0/0   | Cordic/CORDIC_0_16[9].CORDIC_INST/x_calc  |
+| ++y_calc                    |           | 44/44         | 0/0           | 64/64         | 0/0           | 0/0       | 0/0       | 0/0   | 0/0   | Cordic/CORDIC_0_16[9].CORDIC_INST/y_calc  |
+| ++z_calc                    |           | 28/28         | 0/0           | 48/48         | 0/0           | 0/0       | 0/0       | 0/0   | 0/0   | Cordic/CORDIC_0_16[9].CORDIC_INST/z_calc  |
++---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+
+* Slices can be packed with basic elements from multiple hierarchies.
+  Therefore, a slice will be counted in every hierarchical module
+  that each of its packed basic elements belong to.
+** For each column, there are two numbers reported <A>/<B>.
+   <A> is the number of elements that belong to that specific hierarchical module.
+   <B> is the total number of elements from that hierarchical module and any lower level
+   hierarchical modules below.
+*** The LUTRAM column counts all LUTs used as memory including RAM, ROM, and shift registers.
